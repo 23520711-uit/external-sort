@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info
+
+# PyInstaller spec / output
+*.spec
+dist/
+build/
+
+# Temporary files created by the engine
+temp/
+
+# Output files
+sorted_output.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.bak
